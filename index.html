@@ -11,52 +11,58 @@
       crossorigin="anonymous"
     />
     <link rel="stylesheet" href="/styles/style.css">
+    <link rel="stylesheet" href="/styles/font.css">
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   </head>
   <body class="bg-hero">
-<!-- Navbar section -->
-
-    <nav class="navbar lg:navbar-expand position-absolute top-0 start-50 translate-middle-x mt-3 z-3 navbar-blur fg-2">
-        <div class="container-fluid d-flex justify-between items-center">
-            <a class="navbar-brand" href="#">Navbar</a>
-            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNavMenu" aria-controls="navbarNavMenu" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon" aria-hidden="true"></span>
-            </button>
-            <dialog class="drawer drawer-end" id="navbarNavMenu" aria-labelledby="navbarNavMenuLabel">
-            <div class="drawer-header">
-                <h5 class="drawer-title" id="navbarNavMenuLabel">Menu</h5>
-                <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+    <!-- Navbar section -->
+        <nav class="navbar lg:navbar-expand top-0 start-50 translate-middle-x mt-3 z-3 mb-7 navbar-blur fg-2">  <!-- hapus position-absolute biar h1 dibawah navbar -->
+            <div class="container-fluid d-flex justify-between items-center">
+                <a class="navbar-brand" href="#">Navbar</a>
+                <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNavMenu" aria-controls="navbarNavMenu" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+                <dialog class="drawer drawer-end" id="navbarNavMenu" aria-labelledby="navbarNavMenuLabel">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarNavMenuLabel">Menu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body lg:d-flex lg:justify-end justify-content-end justify-start">
+                    <ul class="navbar-nav mx-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-link active" type="button" data-bs-toggle="menu" aria-expanded="false">
+                        Menu link
+                        </button>
+                        <div class="menu">
+                        <a class="menu-item" href="#">Action</a>
+                        <a class="menu-item" href="#">Another action</a>
+                        <a class="menu-item" href="#">Something else here</a>
+                        </div>
+                    </li>
+                    </ul>
+                </div>
+                </dialog>
             </div>
-            <div class="drawer-body lg:d-flex lg:justify-end justify-content-end justify-start">
-                <ul class="navbar-nav mx-0">
-                <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="#">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link active" href="#">Features</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link active" href="#">Pricing</a>
-                </li>
-                <li class="nav-item">
-                    <button class="nav-link active" type="button" data-bs-toggle="menu" aria-expanded="false">
-                    Menu link
-                    </button>
-                    <div class="menu">
-                    <a class="menu-item" href="#">Action</a>
-                    <a class="menu-item" href="#">Another action</a>
-                    <a class="menu-item" href="#">Something else here</a>
-                    </div>
-                </li>
-                </ul>
+        </nav>
+        <!-- Hero Section -->
+        <div class="hero">
+            <div class="container text-center main-text d-flex align-items-center justify-content-center">
+                <p class="text-center h2 hero-font mt-7">Escape to Paradise, <br>Stay Above the Ocean</p>
             </div>
-            </dialog>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <div class="hero">
-
-    </div>
 
     <script
       type="module"
